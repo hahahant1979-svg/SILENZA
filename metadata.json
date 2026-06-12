@@ -1,0 +1,6 @@
+{
+  "name": "SILENZA",
+  "description": "Преміум-студія пілатесу: естетика тихої розкоші, реформери та усвідомлений рух.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
